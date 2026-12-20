@@ -20,5 +20,5 @@
 
 let arry1 = ["hammad", "saeed" , "aliyan" , "umer"];
 // console.log(arry1[1]);
-arry1[0] = arry1[0].replace("hamamd", "Ali");
-console.log(arry1)
+let result = arry1[0].replace("hammad" , "ali");
+console.log(result);
