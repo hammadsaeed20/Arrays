@@ -56,3 +56,8 @@ let names = ["Hammad", "Ali", "Rayyan"];
 for (i = 0; i < names.length; i++){
     console.log("Muhammad " + names[i]);
 }
+
+// Question No: 11 Math Generated
+let num = "20.6"
+let print = Math.round(num);
+console.log(print)
