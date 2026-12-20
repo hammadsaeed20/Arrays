@@ -1,24 +1,58 @@
-// let fruit = ["apple", "banana", "cherry", "date", "elderberry"];
-// console.log(fruit[1]); // Output: apple
+// // Array Practics
+// // let name = ["Hammad" , "Saeed" , "Ali" , "Ahmad"];
+// // console.log(name[0] + name.length);
 
 
-// let fruit = ["apple", "banana", "cherry", "date", "elderberry"];
 
-//  {
-//     console.log(fruit);
-// }
+// Level 2 – Array Methods;
+// Push Method
+let courties = ["Pakistan" , "United Kingdom", "United State"];
+courties.push("China");
+console.log(courties);
 
-// let yourcity = prompt("Enter your city name: ");
-// let cityites = ["Dara Gazi Khan", "Karachi", "Multan", "Lahore", "Islamabad"];
-// cityites.push(yourcity);
-// console.log(cityites[1], cityites[3]);
 
-// let fruit = ["banana", "apple", "orange", "grape"];
-// console.log(fruit); // Output: apple
-// fruit.pop(); // Removes the last element from the array
-// console.log(fruit); // Output: ["banana", "apple", "orange"]
+// Pop Method
+let removes = ["Pakistan" , "United Kingdom", "United State"];
+removes.pop("China");
+console.log(removes);
 
-let arry1 = ["hammad", "saeed" , "aliyan" , "umer"];
-// console.log(arry1[1]);
-let result = arry1[0].replace("hammad" , "ali");
+
+// // Question 6: unshift() and shift()
+// unshift()
+let skills = ["HTML" , "CSS" , "JAVASCRIPT"];
+skills.unshift("Node Js");
+console.log(skills);
+
+
+
+// shift() Method
+let shift = ["HTML" , "CSS" , "JAVASCRIPT"];
+shift.shift("CSS");
+console.log(shift);
+
+
+// Level 3 – Intermediate Arrays
+// Array Length
+let number = ["10" , "12" , "17" , "20" , "44"];
+let length = number.length;
+console.log(length);
+
+
+
+// Question 8: indexOf()
+let index = ["10" , "12" , "17" , "20" , "44"];
+let indexresult = number[2];
+console.log(indexresult);
+
+
+
+// Question 9: includes() Include Function
+let Skills = ["HTML", "CSS" , "JavaScript"];
+let result = Skills.includes("CSS");
 console.log(result);
+
+// Question 10: For Loop
+let names = ["Hammad", "Ali", "Rayyan"];
+for (i = 0; i < names.length; i++){
+    console.log("Muhammad " + names[i]);
+}
