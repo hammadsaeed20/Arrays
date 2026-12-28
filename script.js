@@ -70,6 +70,12 @@
 // nam.splice("Umer")
 // console.log(nam);
 
-let nam = ["hammd", "Ali", "Qasim" , "Umer", "Saeed"];
-let result = nam.slice(1 , 4);
-console.log(result)
+// let nam = ["hammd", "Ali", "Qasim" , "Umer", "Saeed"];
+// let result = nam.slice(1 , 4);
+// console.log(result)
+
+let student = ["Ali", "Hammad", "Umer", "Saeed"];
+function hammad(){
+        let pick = student.slice(1, 3);
+        console.log(pick);
+}
