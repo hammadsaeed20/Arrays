@@ -74,8 +74,16 @@
 // let result = nam.slice(1 , 4);
 // console.log(result)
 
-let student = ["Ali", "Hammad", "Umer", "Saeed"];
-function hammad(){
-        let pick = student.slice(1, 3);
-        console.log(pick);
+// let student = ["Ali", "Hammad", "Umer", "Saeed"];
+// function hammad(){
+//         let pick = student.slice(1, 3);
+//         console.log(pick);
+// }
+
+
+let operatore = prompt("Enter Your Number");
+if(operatore >= 40 && operatore < 100){
+    console.log("You have Pass the Exam")
+} else{
+    console.log("Your Have Not Qualify")
 }
